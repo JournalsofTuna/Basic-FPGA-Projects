@@ -39,7 +39,7 @@ Katsayıların Q1.15'e nicemlenmesinden kaynaklanan en büyük katsayı hatası 
 
 ![Doyurma testi](docs/saturation_test.png)
 
-Hem Vivado 2025.1 xsim ile hem Icarus Verilog ile çalıştırıldı.
+Hem Vivado ile hem Icarus Verilog ile çalıştırıldı.
 
 ## Sentez karşılaştırması
 
