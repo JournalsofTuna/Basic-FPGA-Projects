@@ -10,4 +10,4 @@ This repository contains fundamental digital design and FPGA implementations wri
 | 02 | [PWM Generator](./02_pwm_generator) | Variable duty-cycle PWM controller (~1 kHz, 8-bit resolution) with debounced edge-detected push-buttons | Basys 3 | Behavioral TB & Hardware |
 | 03 | [2-Bit Magnitude Comparator](./03_magnitude_comparator) | 2-bit unsigned magnitude comparator with LED indicator outputs | Basys 3 | Behavioral TB & Hardware |
 | 04 | [Fixed-Point Matrix Mult](./04_fixed_point_matrix_mult) | Q8.8 fixed-point 4×4 matrix multiplication module | Basys 3 | Behavioral TB |
-| 05 | [FIR Filter](./05_fir_filter) | Digital finite impulse response (FIR) filter implementation  | Behavioral TB |
+| 05 | [FIR Filter](./05_fir_filter) | Digital finite impulse response (FIR) filter implementation  | - | Behavioral TB | 
