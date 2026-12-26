@@ -43,7 +43,7 @@ Hem Vivado ile hem Icarus Verilog ile çalıştırıldı.
 
 ## Sentez karşılaştırması
 
-Hedef parça xc7a35tcpg236-1, saat kısıtı 100 MHz (`constraints/fir.xdc`), Vivado 2025.1, **yalnızca sentez** (implementation yapılmadı).
+Hedef parça xc7a35tcpg236-1, saat kısıtı 100 MHz (`constraints/fir.xdc`), Vivado'dan **yalnızca sentez** (implementation yapılmadı).
 
 | | LUT | FF | DSP | WNS (ns) |
 |---|---:|---:|---:|---:|
